@@ -1,0 +1,7 @@
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/uploads/
+backend/*.db
+mobile_app/build/
+mobile_app/.dart_tool/
