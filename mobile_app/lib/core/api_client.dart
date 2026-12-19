@@ -4,7 +4,7 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 class ApiClient {
   // Use your laptop's Wi-Fi IP so both laptop and phone can reach it
-  static const String baseUrl = 'http://192.168.0.120:9000';
+  static const String baseUrl = 'https://household-cms.onrender.com';
   static const _storage = FlutterSecureStorage();
   static String? _webToken;
 
